@@ -1,21 +1,44 @@
 # RAJON NEURAL — Inquiry-to-Lead Automation
 
-A responsive, conversion-focused business website for RAJON NEURAL.
+A multi-page business website for RAJON NEURAL, focused exclusively on inquiry-to-lead automation.
 
-## Project structure
-- `index.html` — semantic page structure and website content
-- `styles.css` — responsive dark SaaS visual system, dashboard mockup and motion
-- `script.js` — mobile navigation, scroll reveals, package selection and demo form behavior
+## Pages
+- `index.html` — Home, interactive before/after hero, workflow overview and FAQ
+- `services.html` — Service scope and components
+- `industries.html` — Industry-specific use cases
+- `how-it-works.html` — Discovery, design, build, testing and handover
+- `about.html` — Positioning and working principles
+- `contact.html` — Project inquiry form preview
+
+## Design system
+- Warm Ivory `#F4F0E8`
+- Obsidian `#171717`
+- Vibrant Orange `#FF7138`
+- Stone `#D9D2C6`
+- Soft Lime `#B8D96C`
+- Editorial Tech / Premium Minimalism art direction
+- Responsive layout, keyboard-accessible controls and reduced-motion support
+
+## Interactions
+- Interactive before/after comparison slider on the homepage
+- Subtle pointer-based 3D parallax in the hero visual
+- Restrained magnetic CTA hover response
+- Responsive mobile navigation
+- Page-entry transition and scroll-to-top on every page navigation
+- Industry accordion details
 
 ## Run locally
-Open `index.html` in a browser, or use a local static server.
+Open `index.html` directly, or use a local static server:
+```bash
+python -m http.server 8000
+```
+Then visit `http://localhost:8000`.
 
 ## Deployment
-This is a static website and can be hosted with GitHub Pages or Vercel. For GitHub Pages, open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then save.
+Static HTML/CSS/JS. Suitable for GitHub Pages. Configure **Settings → Pages → Deploy from a branch → main → /(root)**.
 
-## Important implementation notes
-- The dashboard is illustrative demo content, not live business data.
-- The inquiry form is frontend-only. It deliberately does not claim successful submission or store personal information. Connect a secure backend endpoint before accepting real inquiries.
-- Pricing is intentionally consultation-based and contains no fabricated amounts or discounts.
-- No testimonials, client logos, unsupported performance claims or invented company history are included.
-- Motion respects the user's reduced-motion preference.
+## Important
+- The contact form is frontend-only and does not send or store information. Connect and test a secure backend before collecting real inquiries.
+- Industry examples are illustrative use cases, not claimed client deployments.
+- No fabricated testimonials, customer logos, performance metrics or client results are included.
+- Confirm actual integrations, privacy requirements and scope with each prospective client.
